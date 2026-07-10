@@ -1,0 +1,77 @@
+.planet-heading{
+
+    text-align:center;
+    padding:70px 20px;
+
+}
+
+.planet-heading h1{
+
+    font-size:45px;
+    color:#4db8ff;
+    margin-bottom:20px;
+
+}
+
+.planet-heading p{
+
+    font-size:18px;
+
+}
+/* Planet Cards */
+
+.planet-section{
+
+    display:flex;
+    justify-content:center;
+    flex-wrap:nowrap;
+    gap:30px;
+    margin: 30px 0 60px;
+
+}
+
+.planet-card{
+
+    width:250px;
+    background:#102447;
+    border-radius:10px;
+    padding:20px;
+    text-align:center;
+    transition:0.3s;
+
+}
+
+.planet-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.planet-card img{
+
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    margin-bottom:15px;
+
+}
+
+.planet-card h2{
+
+    color:#4db8ff;
+    margin-bottom:10px;
+
+}
+
+.planet-card p{
+
+    line-height:1.6;
+
+}
+
+.last-row{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}

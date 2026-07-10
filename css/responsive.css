@@ -1,0 +1,59 @@
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:15px;
+}
+
+.hero h1{
+    font-size:36px;
+}
+
+.hero p{
+    font-size:16px;
+}
+
+.hero-content{
+    width:90%;
+}
+.about h2{
+    font-size:32px;
+}
+
+.card{
+    width:100%;
+}
+.planet-card{
+    width:100%;
+}
+.fact-card{
+    width:100%;
+}
+.quiz-section h2{
+    font-size:32px;
+}
+
+.quiz-btn{
+    width:100%;
+    max-width:280px;
+}
+.footer-links{
+    flex-direction:column;
+    gap:15px;
+}
+.contact-section{
+
+    width:90%;
+
+}
+
+.contact-section h1{
+
+    font-size:34px;
+
+}
+
+}
